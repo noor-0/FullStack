@@ -1,0 +1,43 @@
+body{
+    background-image: url();
+    display: flex;
+    justify-content: center;
+}
+
+.body{
+    color: white;
+    width: 500px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    /* background: linear-gradient( #003459,#00a8e8); */
+    background-color: olivedrab;
+    margin: 70px 100px 0 100px;
+    text-align: center;
+    padding: 20px;
+}
+button {
+    background-color: rgb(197, 48, 48);
+    margin: 10px;
+}
+#previous-entries {
+    color: black;
+}
+#increment-button {
+    background-color: goldenrod;
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+#increment-button:active{
+    font-weight: normal;
+    background-color: gray;
+}
+#reset-button:active{
+    background-color: red;
+}
+h1{
+    color: white;
+}

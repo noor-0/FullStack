@@ -1,0 +1,8 @@
+@font-face {
+    font-family: godfather;
+    src: url(the-godfather.regular.ttf);
+}
+
+h1 {
+    font-family: godfather;
+}

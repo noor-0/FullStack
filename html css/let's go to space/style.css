@@ -1,0 +1,38 @@
+.hero{
+    background-size: cover;
+    margin: auto;
+    background-image: url("images/space.gif");
+    color: skyblue;
+    padding: 10px 0 40px 0;
+}
+.footer{
+    padding: 10px;
+    justify-content: center;
+    color: skyblue;
+    border: 5px solid ghostwhite;
+}
+body {
+    text-align: center ;
+    font-family: "Orbitron", "sans-serif";
+}
+#title{
+    text-shadow: 0px 0px 5px blue;
+}
+
+.btn {
+    background: skyblue;
+    border: none;
+    padding: 6px 12px;
+    font-family: inherit;
+}
+
+.underline {
+    /* text-decoration: underline; */
+    border-bottom: 4px solid white;
+}
+
+#logo {
+    width: 100px;
+    padding: none;
+    margin: 0;
+}

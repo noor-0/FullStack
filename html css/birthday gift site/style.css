@@ -1,0 +1,79 @@
+body {
+    font-family: "Happy Monkey", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    /* background: linear-gradient(black, blue, black); */
+    background: linear-gradient(blue, #efb0c9);
+    color: #ffffff;
+}
+#header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 50px;
+}
+
+#profilePic {
+    width: 200px;
+    border-radius: 50%;
+    border: 7px solid #efb0c9;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+}
+#b_age{
+    background: #efb0c9;
+    border-radius: 5px;
+    margin: 15px 0 10px 0;
+    padding: 5px 10px;
+}
+#b_date{
+    margin: 0%;
+    padding: 5px 10px;
+    background: #efb0c9;
+    border-radius: 5px;
+}
+.gift-title {
+    margin-bottom: 15px;
+}
+.gift-hint{
+    margin: 5px;
+}
+.gift-top-img{
+    border-radius: 10px;
+    border: 6px solid white;
+    background-image: url("images/giftimg.png");
+    background-size: cover;
+    height: 400px;
+    width: 400px;
+    margin: 0 auto;
+}
+#happy-hover:hover {
+    background-image: url("images/happy-friends.gif");
+}
+
+#surprised-hover:hover{
+    background-image: url("images/surprisedg.gif");
+}
+
+#cheers-hover {
+    height: 200px;
+}
+#cheers-hover:hover {
+    background-image: url("images/cheers.gif");
+}
+
+.gift-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 80px;
+}
+
+#footer{
+    font-style: italic;
+    margin-bottom: 50px;
+}
