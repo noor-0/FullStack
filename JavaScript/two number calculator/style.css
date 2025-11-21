@@ -1,0 +1,21 @@
+.taking-input{
+    display: flex;
+    justify-content: center;
+    margin: 70px 0 20px 0;
+}
+.operators{
+    display: flex;
+    justify-content: center;
+}
+.btn {
+    border-radius: 10px;
+    padding: 5px;
+    margin: 10px;
+}
+.output{
+    display: flex;
+    justify-content: center;
+}
+#num1, #num2{
+    margin: 10px;
+}
